@@ -1,0 +1,50 @@
+body{
+    background: #e1d8ecda;
+}
+
+.raj{
+    background-color: #0F172A;
+    border-radius: px;
+
+}
+.one{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.watt{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.kutt{
+font-family: 'Times New Roman', Times, serif;
+}
+.bad{
+    width: 100px;
+    padding: 2px;
+    border-radius: 20px;
+}
+.mark{
+    background-color:rgba(56, 52, 52, 0.247)
+    
+}
+.work{
+    background-color:rgba(43, 65, 139, 0.432) ;
+    border-top-left-radius: 90px;
+    
+}
+.cert{
+    background-color: #86a8cf;
+    border-radius: 40px;
+}
+.using{
+    background-color: rgb(255, 255, 255);
+}
+.education{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.para{
+    font-family: 'Times New Roman', Times, serif;
+}
+.progress{
+    height:4px;
+    background:#1f11e6;
+}
